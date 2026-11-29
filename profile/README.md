@@ -4,6 +4,8 @@
 
 # Zuujis CC0 game assets
 
+[Zuujis](https://github.com/zuujiscom) · [Zuujis Craft](https://github.com/zuujis-craft) · [Personal profile](https://github.com/zuujis-owner)
+
 **Free art, 3D models, sounds and game starters for anyone making games.**<br>
 Everything here is public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): use it in personal or commercial games,
 change it however you like, no credit needed.
