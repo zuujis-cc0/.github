@@ -111,7 +111,7 @@ Copies of other people's CC0 work, so game makers can take single files straight
 ### 🏞️ Poly Haven
 Photo-scanned textures (1K and 2K maps), glTF models and HDRI skies, one repository per category.
 
-**2,395 assets in 64 repositories, 36.7 GB.** 64 of 64 filled so far.
+**2,396 assets in 64 repositories, 36.8 GB.** 64 of 64 filled so far.
 
 [All repositories](https://github.com/orgs/zuujis-cc0/repositories?q=polyhaven-) · [polyhaven.com](https://polyhaven.com) · [Support Poly Haven](https://www.patreon.com/polyhaven/overview)
 </td>
@@ -131,7 +131,7 @@ PBR materials, decals, atlases and terrains (1K and 2K), HDRIs, low-poly models 
 ### 🎮 OpenGameArt
 Every CC0 entry as uploaded (ZIPs unpacked), Kenney's and Quaternius's uploads first. OpenGameArt asks for ten seconds between requests, so this one grows a little every day.
 
-**12,352 assets in 163 repositories, 132.2 GB.** 95 of 163 filled so far.
+**13,902 assets in 172 repositories, 139.2 GB.** 107 of 172 filled so far.
 
 [All repositories](https://github.com/orgs/zuujis-cc0/repositories?q=opengameart-) · [opengameart.org](https://opengameart.org) · [Support OpenGameArt](https://opengameart.org/content/faq)
 </td>
@@ -140,7 +140,7 @@ Every CC0 entry as uploaded (ZIPs unpacked), Kenney's and Quaternius's uploads f
 
 ### Browse by topic
 
-Too many repositories to list here, so [**the catalogue**](https://github.com/zuujis-cc0/cc0-catalog#readme) groups all 16,131 assets by what they are, across sources, with a picture of each.
+Too many repositories to list here, so [**the catalogue**](https://github.com/zuujis-cc0/cc0-catalog#readme) groups all 17,681 assets by what they are, across sources, with a picture of each.
 
 **🧱 Textures and materials:** [Wood](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/wood.md) (526) · [Brick and block](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/brick.md) (302) · [Stone and rock](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/stone.md) (353) · [Roads and paving](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/paving.md) (283) · [Tiles and roofing](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/tiles.md) (251) · [Concrete, plaster and walls](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/walls.md) (267) · [Ground, grass and snow](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/ground.md) (411) · [Metal](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/metal.md) (290) · [Fabric and leather](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/fabric.md) (254) · [Dirt, scratches and wear](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/wear.md) (66) · [Plastic, paper and more](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/other-surfaces.md) (134)
 
@@ -150,7 +150,7 @@ Too many repositories to list here, so [**the catalogue**](https://github.com/zu
 
 **🪑 3D models:** [Furniture, decor and lights](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/furniture.md) (151) · [Plants, rocks and nature](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/nature-models.md) (103) · [Food and kitchen](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/food.md) (67) · [Tools and weapons](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/tools.md) (65) · [Vehicles](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/vehicles.md) (11) · [Buildings and industry](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/buildings.md) (37) · [Everyday objects](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/objects.md) (122)
 
-**🎮 Game art:** [2D art and sprites](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/art-2d.md) (4,522) · [3D game art](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/art-3d.md) (1,726) · [Game textures](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/game-textures.md) (461) · [Music](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/music.md) (3,361) · [Sound effects](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/sounds.md) (547) · [Concept art](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/concept.md) (151) · [Other game assets](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/game-other.md) (34)
+**🎮 Game art:** [2D art and sprites](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/art-2d.md) (5,404) · [3D game art](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/art-3d.md) (1,983) · [Game textures](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/game-textures.md) (497) · [Music](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/music.md) (3,687) · [Sound effects](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/sounds.md) (579) · [Concept art](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/concept.md) (166) · [Other game assets](https://github.com/zuujis-cc0/cc0-catalog/blob/main/topics/game-other.md) (36)
 
 Coming next: links-only lists of CC0 packs on itch.io and Freesound (downloads stay on their sites).
 <!-- mirrors:end -->
